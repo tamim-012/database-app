@@ -1,0 +1,45 @@
+========================================
+  COPY-PASTE THESE COMMANDS IN ORDER
+========================================
+
+1. Navigate to folder:
+cd "C:\Users\ahamm\OneDrive\Desktop\Database p1"
+
+2. Install dependencies:
+npm install
+
+3. Install Vercel CLI:
+npm install -g vercel
+
+4. Login to Vercel:
+vercel login
+
+5. Build web version:
+npm run build:web
+
+6. Deploy to Vercel:
+vercel --prod
+
+========================================
+  WHEN ASKED QUESTIONS, ANSWER:
+========================================
+
+Q: "Set up and deploy?"
+A: Y (then press Enter)
+
+Q: "Which scope?"
+A: 1 (or select your account, then press Enter)
+
+Q: "Link to existing project?"
+A: N (then press Enter)
+
+Q: "What's your project's name?"
+A: (just press Enter for default)
+
+Q: "In which directory is your code located?"
+A: (just press Enter for default: ./)
+
+========================================
+  DONE! Copy the URL and open in browser
+========================================
+
